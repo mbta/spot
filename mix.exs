@@ -32,7 +32,7 @@ defmodule Spot.MixProject do
       {:subway_inputs, git: "https://github.com/mbta/subway_inputs.git", branch: "main"},
       {:tz, "0.28.4"},
       {:ex_aws, "2.7.0"},
-      {:ex_aws_s3, "2.5.9"}
+      {:ex_aws_s3, "== 2.6.1"}
     ]
   end
 end
